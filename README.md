@@ -126,8 +126,8 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 
 | Repository | Language | Last push (UTC) | Stars |
 | :--- | :--- | :--- | ---: |
+| [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | 2026-11-30 | 1 |
 | [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | 2026-11-29 | 0 |
-| [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | 2026-11-27 | 1 |
 | [netpro-2026](https://github.com/jxxzy/netpro-2026) | Python | 2026-11-26 | 0 |
 | [proposal-proyek3](https://github.com/jxxzy/proposal-proyek3) | CSS | 2026-11-20 | 0 |
 | [gcfbackend](https://github.com/jxxzy/gcfbackend) | Go | 2026-11-20 | 0 |
@@ -165,7 +165,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [GIS-GOLANG](https://github.com/jxxzy/GIS-GOLANG) | Go | Non-fork | 0 | 2024-02-19 |
 | [gis7](https://github.com/jxxzy/gis7) | — | Non-fork | 0 | 2023-11-10 |
 | [go-ethereum](https://github.com/jxxzy/go-ethereum) | — | Fork | 0 | 2024-02-20 |
-| [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | Non-fork | 1 | 2026-11-27 |
+| [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | Non-fork | 1 | 2026-11-30 |
 | [jsshn12](https://github.com/jxxzy/jsshn12) | — | Non-fork | 0 | 2022-06-30 |
 | [jxxzy](https://github.com/jxxzy/jxxzy) | Python | Non-fork | 1 | — |
 | [Jxxzy.github.io](https://github.com/jxxzy/Jxxzy.github.io) | HTML | Non-fork | 1 | 2026-11-19 |
