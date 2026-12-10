@@ -126,10 +126,10 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 
 | Repository | Language | Last push (UTC) | Stars |
 | :--- | :--- | :--- | ---: |
-| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | 2026-12-09 | 0 |
+| [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | 2026-12-10 | 1 |
+| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | 2026-12-10 | 0 |
 | [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | CSS | 2026-12-03 | 0 |
 | [algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) | JavaScript | 2026-12-03 | 1 |
-| [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | 2026-12-03 | 1 |
 | [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | 2026-12-03 | 1 |
 | [happy-birthday](https://github.com/jxxzy/happy-birthday) | HTML | 2026-12-01 | 0 |
 | [proposal-proyek3](https://github.com/jxxzy/proposal-proyek3) | CSS | 2026-11-20 | 0 |
@@ -176,7 +176,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [niia](https://github.com/jxxzy/niia) | Python | Fork | 0 | 2026-11-20 |
 | [nlp](https://github.com/jxxzy/nlp) | Python | Fork | 0 | 2026-11-19 |
 | [open-layer](https://github.com/jxxzy/open-layer) | JavaScript | Non-fork | 0 | 2026-11-19 |
-| [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | Non-fork | 1 | 2026-12-03 |
+| [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | Non-fork | 1 | 2026-12-10 |
 | [PowerPlatformConnectors](https://github.com/jxxzy/PowerPlatformConnectors) | — | Fork | 0 | 2024-02-20 |
 | [proposal-proyek3](https://github.com/jxxzy/proposal-proyek3) | CSS | Non-fork | 0 | 2026-11-20 |
 | [react-native-test-app](https://github.com/jxxzy/react-native-test-app) | — | Fork | 0 | 2024-02-20 |
@@ -203,7 +203,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [hypehostx](https://github.com/NEXORAID-ID/hypehostx) | HTML | Non-fork | 0 | 2026-11-15 |
 | [hyperboostx-v3](https://github.com/NEXORAID-ID/hyperboostx-v3) | C\# | Non-fork | 0 | 2026-11-16 |
 | [hyperboostx-v3-prototype](https://github.com/NEXORAID-ID/hyperboostx-v3-prototype) | HTML | Non-fork | 1 | 2026-11-17 |
-| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | Non-fork | 0 | 2026-12-09 |
+| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | Non-fork | 0 | 2026-12-10 |
 
 </details>
 
