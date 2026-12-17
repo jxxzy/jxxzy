@@ -126,9 +126,9 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 
 | Repository | Language | Last push (UTC) | Stars |
 | :--- | :--- | :--- | ---: |
+| [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | 2026-12-17 | 0 |
 | [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | 2026-12-17 | 0 |
 | [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | 2026-12-10 | 1 |
-| [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | 2026-12-10 | 0 |
 | [algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) | JavaScript | 2026-12-03 | 1 |
 | [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | 2026-12-03 | 1 |
 | [happy-birthday](https://github.com/jxxzy/happy-birthday) | HTML | 2026-12-01 | 0 |
@@ -172,7 +172,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [Jxxzy.github.io](https://github.com/jxxzy/Jxxzy.github.io) | HTML | Non-fork | 1 | 2026-11-19 |
 | [linux](https://github.com/jxxzy/linux) | — | Fork | 0 | 2024-02-19 |
 | [minio](https://github.com/jxxzy/minio) | — | Fork | 0 | 2024-02-20 |
-| [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | Non-fork | 0 | 2026-12-10 |
+| [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | Non-fork | 0 | 2026-12-17 |
 | [niia](https://github.com/jxxzy/niia) | Python | Fork | 0 | 2026-11-20 |
 | [nlp](https://github.com/jxxzy/nlp) | Python | Fork | 0 | 2026-11-19 |
 | [open-layer](https://github.com/jxxzy/open-layer) | JavaScript | Non-fork | 0 | 2026-11-19 |
