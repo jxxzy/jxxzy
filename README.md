@@ -103,7 +103,7 @@ A collaborative Flutter/Dart application for GPS coordinates, elevation, offline
 <!-- AUTO:PUBLIC-REPOSITORIES:START -->
 | Personal public | Personal non-fork | Personal forks | NEXORAID public |
 | :---: | :---: | :---: | :---: |
-| **52** | **36** | **16** | **4** |
+| **53** | **37** | **16** | **3** |
 
 Public metadata from the GitHub REST API. Non-fork does not imply original authorship.
 
@@ -126,8 +126,8 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 
 | Repository | Language | Last push (UTC) | Stars |
 | :--- | :--- | :--- | ---: |
+| [nexoraid-id.github.io](https://github.com/jxxzy/nexoraid-id.github.io) | JavaScript | 2026-12-17 | 0 |
 | [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | 2026-12-17 | 0 |
-| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | 2026-12-17 | 0 |
 | [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | JavaScript | 2026-12-10 | 1 |
 | [algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) | JavaScript | 2026-12-03 | 1 |
 | [HyperBoostX](https://github.com/jxxzy/HyperBoostX) | C\# | 2026-12-03 | 1 |
@@ -136,7 +136,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [gcfbackend](https://github.com/jxxzy/gcfbackend) | Go | 2026-11-20 | 0 |
 
 <details>
-<summary><b>Personal repositories (52)</b></summary>
+<summary><b>Personal repositories (53)</b></summary>
 
 | Repository | Language | Type | Stars | Last push (UTC) |
 | :--- | :--- | :--- | ---: | :--- |
@@ -173,6 +173,7 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 | [linux](https://github.com/jxxzy/linux) | — | Fork | 0 | 2024-02-19 |
 | [minio](https://github.com/jxxzy/minio) | — | Fork | 0 | 2024-02-20 |
 | [netpro.github.io](https://github.com/jxxzy/netpro.github.io) | Python | Non-fork | 0 | 2026-12-17 |
+| [nexoraid-id.github.io](https://github.com/jxxzy/nexoraid-id.github.io) | JavaScript | Non-fork | 0 | 2026-12-17 |
 | [niia](https://github.com/jxxzy/niia) | Python | Fork | 0 | 2026-11-20 |
 | [nlp](https://github.com/jxxzy/nlp) | Python | Fork | 0 | 2026-11-19 |
 | [open-layer](https://github.com/jxxzy/open-layer) | JavaScript | Non-fork | 0 | 2026-11-19 |
@@ -196,14 +197,13 @@ Counts public non-fork, non-archived repositories, excluding this profile. Not a
 </details>
 
 <details>
-<summary><b>NEXORAID repositories (4)</b></summary>
+<summary><b>NEXORAID repositories (3)</b></summary>
 
 | Repository | Language | Type | Stars | Last push (UTC) |
 | :--- | :--- | :--- | ---: | :--- |
 | [hypehostx](https://github.com/NEXORAID-ID/hypehostx) | HTML | Non-fork | 0 | 2026-11-15 |
 | [hyperboostx-v3](https://github.com/NEXORAID-ID/hyperboostx-v3) | C\# | Non-fork | 0 | 2026-11-16 |
 | [hyperboostx-v3-prototype](https://github.com/NEXORAID-ID/hyperboostx-v3-prototype) | HTML | Non-fork | 1 | 2026-11-17 |
-| [nexoraid-id.github.io](https://github.com/NEXORAID-ID/nexoraid-id.github.io) | JavaScript | Non-fork | 0 | 2026-12-17 |
 
 </details>
 
