@@ -1,0 +1,25 @@
+<svg width="1600" height="250" viewBox="0 0 1600 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY animated terminal stream</title>
+<desc id="desc">Animated terminal-style view of a build, test, release and creative workflow.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#050B14"/><stop offset="1" stop-color="#15122A"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+ <style>
+  .cursor{animation:blink 1s steps(2,end) infinite}
+  .scan{animation:scan 5s linear infinite}
+  .line{animation:rise 6s ease-in-out infinite}
+  .line2{animation:rise 6s ease-in-out infinite 1s}
+  .line3{animation:rise 6s ease-in-out infinite 2s}
+  .line4{animation:rise 6s ease-in-out infinite 3s}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes scan{0%{transform:translateX(-180px);opacity:0}20%,75%{opacity:.7}100%{transform:translateX(1750px);opacity:0}}
+  @keyframes rise{0%,10%{opacity:.2;transform:translateY(7px)}25%,100%{opacity:1;transform:translateY(0)}}
+ </style>
+</defs>
+<rect width="1600" height="250" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="248" rx="23" stroke="#334155"/>
+<rect x="28" y="25" width="1544" height="198" rx="14" fill="#030712" stroke="#1E293B"/>
+<circle cx="58" cy="52" r="6" fill="#FB7185"/><circle cx="80" cy="52" r="6" fill="#FBBF24"/><circle cx="102" cy="52" r="6" fill="#34D399"/>
+<text x="132" y="57" fill="#64748B" font-family="monospace" font-size="13">jxxzy@build-station — profile.log</text>
+<g font-family="monospace" font-size="15"><text class="line" x="70" y="98" fill="#67E8F9">$ init --workspace hyperboostx-v3 nexoraid netpro</text><text class="line2" x="70" y="128" fill="#6EE7B7">[pass] repositories linked · source-of-truth map loaded</text><text class="line3" x="70" y="158" fill="#C4B5FD">[info] testing · packaging · recovery · documentation</text><text class="line4" x="70" y="188" fill="#F9A8D4">[ship] software + community + music = JXXZY</text><text class="cursor" x="70" y="212" fill="#F8FAFC">_</text></g>
+<rect class="scan" x="-180" y="25" width="120" height="198" fill="#22D3EE" fill-opacity=".12" filter="url(#glow)"/>
+</svg>
