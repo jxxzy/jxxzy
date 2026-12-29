@@ -1,0 +1,49 @@
+<svg width="1600" height="430" viewBox="0 0 1600 430" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY profile banner</title>
+<desc id="desc">Animated neon profile banner for JXXZY, software developer, NEXORAID founder and DJ.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="430" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#07111F"/><stop offset=".48" stop-color="#111B3A"/><stop offset="1" stop-color="#1B0E32"/>
+  </linearGradient>
+  <linearGradient id="line" x1="80" y1="40" x2="1520" y2="390" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+  </linearGradient>
+  <radialGradient id="glowA"><stop stop-color="#22D3EE" stop-opacity=".36"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB"><stop stop-color="#A78BFA" stop-opacity=".3"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" stroke="#8BA3C7" stroke-opacity=".1"/></pattern>
+  <style>
+    .pulse{animation:pulse 3.2s ease-in-out infinite}
+    .pulse2{animation:pulse 4.5s ease-in-out infinite 1s}
+    .float{animation:float 6s ease-in-out infinite}
+    .scan{animation:scan 5.5s linear infinite}
+    .dash{stroke-dasharray:12 18;animation:dash 9s linear infinite}
+    @keyframes pulse{0%,100%{opacity:.25;transform:scale(.92)}50%{opacity:.75;transform:scale(1.08)}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    @keyframes scan{0%{transform:translateX(-260px);opacity:0}20%,80%{opacity:.7}100%{transform:translateX(1840px);opacity:0}}
+    @keyframes dash{to{stroke-dashoffset:-240}}
+  </style>
+</defs>
+<rect width="1600" height="430" rx="28" fill="url(#bg)"/>
+<rect x="1" y="1" width="1598" height="428" rx="27" stroke="#8BA3C7" stroke-opacity=".22"/>
+<rect width="1600" height="430" fill="url(#grid)"/>
+<circle class="pulse" cx="170" cy="100" r="210" fill="url(#glowA)" filter="url(#blur)"/>
+<circle class="pulse2" cx="1430" cy="340" r="250" fill="url(#glowB)" filter="url(#blur)"/>
+<path class="dash" d="M-80 355C250 120 480 495 810 230C1120-20 1320 230 1680 65" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+<path class="dash" d="M-40 385C270 155 470 510 820 265C1130 45 1360 255 1640 115" stroke="#22D3EE" stroke-opacity=".22" stroke-width="1"/>
+<g class="float">
+  <rect x="1160" y="72" width="274" height="170" rx="18" fill="#0B1428" fill-opacity=".72" stroke="#A78BFA" stroke-opacity=".4"/>
+  <circle cx="1190" cy="103" r="5" fill="#FB7185"/><circle cx="1210" cy="103" r="5" fill="#FBBF24"/><circle cx="1230" cy="103" r="5" fill="#34D399"/>
+  <path d="M1192 142L1214 158L1192 174M1228 174H1268" stroke="#67E8F9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1192" y="210" fill="#9FB3D1" font-family="monospace" font-size="15">ship responsibly_</text>
+</g>
+<g transform="translate(105 88)">
+  <text x="0" y="28" fill="#67E8F9" font-family="monospace" font-size="16" letter-spacing="4">JXXZY / MR.4NONY</text>
+  <text x="0" y="108" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">BUILD.</text>
+  <text x="0" y="186" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">BOOST.</text>
+  <text x="0" y="264" fill="url(#line)" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">CREATE.</text>
+  <text x="4" y="310" fill="#B9C8E2" font-family="Arial, Helvetica, sans-serif" font-size="20">Software developer · NEXORAID founder · DJ / producer</text>
+</g>
+<rect class="scan" x="-260" y="0" width="180" height="430" fill="url(#glowA)" opacity=".7"/>
+</svg>
