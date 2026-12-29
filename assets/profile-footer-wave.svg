@@ -1,0 +1,6 @@
+<svg width="1600" height="120" viewBox="0 0 1600 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JXXZY Fun Fly Enjoy">
+<defs><linearGradient id="g" x1="0" y1="60" x2="1600" y2="60"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient><style>.wave{stroke-dasharray:18 20;animation:move 8s linear infinite}@keyframes move{to{stroke-dashoffset:-240}}</style></defs>
+<path class="wave" d="M0 65C140 15 250 115 390 65S640 15 800 65S1060 115 1200 65S1460 15 1600 65" stroke="url(#g)" stroke-width="3" opacity=".85"/>
+<path d="M0 78C140 28 250 128 390 78S640 28 800 78S1060 128 1200 78S1460 28 1600 78" stroke="#8BA3C7" stroke-opacity=".25"/>
+<text x="800" y="45" text-anchor="middle" fill="white" font-family="Arial" font-size="18" font-weight="700" letter-spacing="5">FUN · FLY · ENJOY</text>
+</svg>
