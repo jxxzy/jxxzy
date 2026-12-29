@@ -1,0 +1,34 @@
+<svg width="1600" height="360" viewBox="0 0 1600 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY technology orbit</title>
+<desc id="desc">Animated orbit of the technologies used across desktop, web, cloud, GIS and creative projects.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#071426"/><stop offset=".5" stop-color="#141B3D"/><stop offset="1" stop-color="#26112F"/></linearGradient>
+ <linearGradient id="ring" x1="220" y1="60" x2="1380" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".35" stop-color="#34D399"/><stop offset=".68" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+ <style>
+  .spin{transform-origin:800px 180px;animation:spin 24s linear infinite}
+  .spin2{transform-origin:800px 180px;animation:spin 34s linear infinite reverse}
+  .node{animation:breathe 3s ease-in-out infinite}
+  .node2{animation:breathe 3s ease-in-out infinite .8s}
+  .node3{animation:breathe 3s ease-in-out infinite 1.6s}
+  .node4{animation:breathe 3s ease-in-out infinite 2.4s}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes breathe{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.1)}}
+ </style>
+</defs>
+<rect width="1600" height="360" rx="26" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="358" rx="25" stroke="#8BA3C7" stroke-opacity=".2"/>
+<text x="800" y="38" text-anchor="middle" fill="#CFFAFE" font-family="monospace" font-size="14" letter-spacing="4">TECHNOLOGY ORBIT / USED + EXPLORED ACROSS CURRENT WORK</text>
+<circle cx="800" cy="188" r="128" fill="#7C3AED" fill-opacity=".1" filter="url(#glow)"/>
+<circle cx="800" cy="188" r="56" fill="#101B37" stroke="#22D3EE" stroke-opacity=".6"/><text x="800" y="181" text-anchor="middle" fill="white" font-family="Arial" font-size="21" font-weight="700">JXXZY</text><text x="800" y="204" text-anchor="middle" fill="#9FB3D1" font-family="monospace" font-size="11">BUILD / BOOST / CREATE</text>
+<g class="spin"><ellipse cx="800" cy="188" rx="250" ry="92" stroke="url(#ring)" stroke-width="2" opacity=".55"/><ellipse cx="800" cy="188" rx="410" ry="138" stroke="url(#ring)" stroke-width="1" stroke-dasharray="8 16" opacity=".5"/><ellipse cx="800" cy="188" rx="585" ry="166" stroke="url(#ring)" stroke-width="1" stroke-dasharray="4 18" opacity=".35"/></g>
+<g class="spin2" font-family="monospace" font-size="13" font-weight="700">
+ <g class="node"><circle cx="550" cy="96" r="25" fill="#0E7490"/><text x="550" y="101" text-anchor="middle" fill="white">C#</text></g>
+ <g class="node2"><circle cx="1040" cy="96" r="25" fill="#F59E0B"/><text x="1040" y="101" text-anchor="middle" fill="#111827">JS</text></g>
+ <g class="node3"><circle cx="390" cy="188" r="25" fill="#2563EB"/><text x="390" y="193" text-anchor="middle" fill="white">PY</text></g>
+ <g class="node4"><circle cx="1210" cy="188" r="25" fill="#16A34A"/><text x="1210" y="193" text-anchor="middle" fill="white">GO</text></g>
+ <g class="node"><circle cx="550" cy="280" r="25" fill="#F38020"/><text x="550" y="285" text-anchor="middle" fill="white">CLOUD</text></g>
+ <g class="node2"><circle cx="1040" cy="280" r="25" fill="#7C3AED"/><text x="1040" y="285" text-anchor="middle" fill="white">AI</text></g>
+ <g class="node3"><circle cx="225" cy="188" r="25" fill="#2E7D32"/><text x="225" y="193" text-anchor="middle" fill="white">GIS</text></g>
+ <g class="node4"><circle cx="1375" cy="188" r="25" fill="#BE185D"/><text x="1375" y="193" text-anchor="middle" fill="white">DJ</text></g>
+</g>
+</svg>
