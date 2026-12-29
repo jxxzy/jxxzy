@@ -1,45 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img">
-<title>JXXZY public repository analytics</title>
-<desc>GitHub API public repository counts, stars, forks and most common primary languages.</desc>
-<style>text[fill="#64748b"]{fill:#475569}@media (prefers-color-scheme: dark){text[fill="#64748b"]{fill:#cbd5e1}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY repository inventory and visual system</title>
+<desc id="desc">Animated inventory snapshot showing 57 repositories, 55 public repositories, 2 private repositories and 19 local SVG visual assets.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#1a1230"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<style>
+  .card{transform-box:fill-box;transform-origin:center;animation:cardFloat 5s ease-in-out infinite}
+  .card2{transform-box:fill-box;transform-origin:center;animation:cardFloat 5s ease-in-out infinite .7s}
+  .card3{transform-box:fill-box;transform-origin:center;animation:cardFloat 5s ease-in-out infinite 1.4s}
+  .card4{transform-box:fill-box;transform-origin:center;animation:cardFloat 5s ease-in-out infinite 2.1s}
+  .bar{transform-box:fill-box;transform-origin:left center;animation:barGrow 3.8s ease-in-out infinite}
+  .bar2{transform-box:fill-box;transform-origin:left center;animation:barGrow 3.8s ease-in-out infinite .6s}
+  .bar3{transform-box:fill-box;transform-origin:left center;animation:barGrow 3.8s ease-in-out infinite 1.2s}
+  .bar4{transform-box:fill-box;transform-origin:left center;animation:barGrow 3.8s ease-in-out infinite 1.8s}
+  @keyframes cardFloat{0%,100%{transform:translateY(0);opacity:.82}50%{transform:translateY(-5px);opacity:1}}
+  @keyframes barGrow{0%,100%{transform:scaleX(.78);opacity:.7}50%{transform:scaleX(1);opacity:1}}
+  @media (prefers-reduced-motion:reduce){
+    .card,.card2,.card3,.card4,.bar,.bar2,.bar3,.bar4{animation-duration:.001ms!important;animation-iteration-count:1!important}
+  }
+</style>
+<rect width="900" height="350" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="898" height="348" rx="21" fill="none" stroke="#8ba3c7" stroke-opacity=".25"/>
+<text id="title" x="28" y="36" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">JXXZY / REPOSITORY INVENTORY</text>
+<text x="28" y="54" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Live account snapshot · 30 December 2026 · local visual system</text>
 <g font-family="system-ui, sans-serif">
-<text x="28" y="36" font-size="21" font-weight="700" fill="#64748b">JXXZY / PUBLIC REPOSITORY ANALYTICS</text>
-<rect x="28" y="55" width="199" height="78" rx="10" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<text x="40" y="77" font-size="11" fill="#64748b">PERSONAL PUBLIC</text>
-<text x="40" y="112" font-size="28" font-weight="700" fill="#64748b">53</text>
-<rect x="243" y="55" width="199" height="78" rx="10" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<text x="255" y="77" font-size="11" fill="#64748b">NEXORAID PUBLIC</text>
-<text x="255" y="112" font-size="28" font-weight="700" fill="#64748b">3</text>
-<rect x="458" y="55" width="199" height="78" rx="10" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<text x="470" y="77" font-size="11" fill="#64748b">PUBLIC STARS</text>
-<text x="470" y="112" font-size="28" font-weight="700" fill="#64748b">7</text>
-<rect x="673" y="55" width="199" height="78" rx="10" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<text x="685" y="77" font-size="11" fill="#64748b">PERSONAL FORKS</text>
-<text x="685" y="112" font-size="28" font-weight="700" fill="#64748b">16</text>
-<text x="28" y="163" font-size="15" font-weight="600" fill="#64748b">Primary languages by repository count</text>
-<text x="28" y="198" font-size="12" fill="#64748b">JavaScript</text>
-<rect x="235" y="187" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="187" width="530" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="198" font-size="12" fill="#64748b">18</text>
-<text x="28" y="222" font-size="12" fill="#64748b">HTML</text>
-<rect x="235" y="211" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="211" width="206" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="222" font-size="12" fill="#64748b">7</text>
-<text x="28" y="246" font-size="12" fill="#64748b">Unspecified</text>
-<rect x="235" y="235" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="235" width="147" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="246" font-size="12" fill="#64748b">5</text>
-<text x="28" y="270" font-size="12" fill="#64748b">Go</text>
-<rect x="235" y="259" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="259" width="88" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="270" font-size="12" fill="#64748b">3</text>
-<text x="28" y="294" font-size="12" fill="#64748b">C#</text>
-<rect x="235" y="283" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="283" width="59" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="294" font-size="12" fill="#64748b">2</text>
-<text x="28" y="318" font-size="12" fill="#64748b">Python</text>
-<rect x="235" y="307" width="530" height="12" rx="6" fill="none" stroke="#64748b" stroke-opacity=".45"/>
-<rect x="235" y="307" width="59" height="12" rx="6" fill="#8b5cf6"/>
-<text x="795" y="318" font-size="12" fill="#64748b">2</text>
-<text x="28" y="337" fill="#64748b" font-size="11">Source: GitHub REST API | Public metadata only | No estimated contribution counts</text>
-</g></svg>
+  <g class="card"><rect x="28" y="70" width="199" height="70" rx="10" fill="#0f1c32" stroke="#22d3ee" stroke-opacity=".55"/><text x="42" y="92" font-size="11" fill="#67e8f9">ACCOUNT REPOSITORIES</text><text x="42" y="124" font-size="27" font-weight="700" fill="#f8fafc">57</text></g>
+  <g class="card2"><rect x="243" y="70" width="199" height="70" rx="10" fill="#111b35" stroke="#8b5cf6" stroke-opacity=".55"/><text x="257" y="92" font-size="11" fill="#c4b5fd">PUBLIC</text><text x="257" y="124" font-size="27" font-weight="700" fill="#f8fafc">55</text></g>
+  <g class="card3"><rect x="458" y="70" width="199" height="70" rx="10" fill="#1a172f" stroke="#f472b6" stroke-opacity=".55"/><text x="472" y="92" font-size="11" fill="#f9a8d4">PRIVATE</text><text x="472" y="124" font-size="27" font-weight="700" fill="#f8fafc">2</text></g>
+  <g class="card4"><rect x="673" y="70" width="199" height="70" rx="10" fill="#101f2a" stroke="#34d399" stroke-opacity=".55"/><text x="687" y="92" font-size="11" fill="#86efac">LOCAL SVG VISUALS</text><text x="687" y="124" font-size="27" font-weight="700" fill="#f8fafc">19</text></g>
+</g>
+<text x="28" y="173" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Repository groups</text>
+<g font-family="system-ui, sans-serif" font-size="12">
+  <text x="28" y="204" fill="#cbd5e1">Core products / identity</text><rect x="235" y="193" width="530" height="13" rx="6" fill="#172554"/><rect class="bar" x="235" y="193" width="430" height="13" rx="6" fill="url(#accent)"/><text x="795" y="204" fill="#cbd5e1">13</text>
+  <text x="28" y="229" fill="#cbd5e1">Bots / messaging</text><rect x="235" y="218" width="530" height="13" rx="6" fill="#172554"/><rect class="bar2" x="235" y="218" width="530" height="13" rx="6" fill="url(#accent)"/><text x="795" y="229" fill="#cbd5e1">16</text>
+  <text x="28" y="254" fill="#cbd5e1">GIS / coursework</text><rect x="235" y="243" width="530" height="13" rx="6" fill="#172554"/><rect class="bar3" x="235" y="243" width="530" height="13" rx="6" fill="url(#accent)"/><text x="795" y="254" fill="#cbd5e1">16</text>
+  <text x="28" y="279" fill="#cbd5e1">AI / infrastructure</text><rect x="235" y="268" width="530" height="13" rx="6" fill="#172554"/><rect class="bar4" x="235" y="268" width="530" height="13" rx="6" fill="url(#accent)"/><text x="795" y="279" fill="#cbd5e1">12</text>
+</g>
+<text x="28" y="322" font-family="monospace" font-size="11" fill="#94a3b8">Source: GitHub account inventory · public metadata only · no estimated contribution counts</text>
+</svg>
