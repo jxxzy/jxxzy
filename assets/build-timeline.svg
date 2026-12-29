@@ -1,0 +1,27 @@
+<svg width="1600" height="190" viewBox="0 0 1600 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY build timeline</title>
+<desc id="desc">Animated timeline from learning to building, testing, deploying and creating.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#081527"/><stop offset="1" stop-color="#21112F"/></linearGradient>
+ <linearGradient id="line" x1="110" y1="95" x2="1490" y2="95" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+ <style>
+  .dot{animation:dot 3.6s ease-in-out infinite}
+  .dot2{animation:dot 3.6s ease-in-out infinite .7s}
+  .dot3{animation:dot 3.6s ease-in-out infinite 1.4s}
+  .dot4{animation:dot 3.6s ease-in-out infinite 2.1s}
+  .dot5{animation:dot 3.6s ease-in-out infinite 2.8s}
+  .flow{stroke-dasharray:8 18;animation:flow 6s linear infinite}
+  @keyframes dot{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.12)}}
+  @keyframes flow{to{stroke-dashoffset:-208}}
+ </style>
+</defs>
+<rect width="1600" height="190" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="188" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
+<path d="M130 95H1470" stroke="#3B4968" stroke-width="6" stroke-linecap="round"/><path class="flow" d="M130 95H1470" stroke="url(#line)" stroke-width="2"/>
+<g fill="white" font-family="Arial" font-size="16" font-weight="700" text-anchor="middle"><text x="130" y="45">LEARN</text><text x="465" y="45">BUILD</text><text x="800" y="45">TEST</text><text x="1135" y="45">DEPLOY</text><text x="1470" y="45">CREATE</text></g>
+<g fill="#9FB3D1" font-family="monospace" font-size="12" text-anchor="middle"><text x="130" y="151">research · explore</text><text x="465" y="151">design · implement</text><text x="800" y="151">audit · verify</text><text x="1135" y="151">package · operate</text><text x="1470" y="151">music · visual · community</text></g>
+<g class="dot"><circle cx="130" cy="95" r="24" fill="#22D3EE" fill-opacity=".2"/><circle cx="130" cy="95" r="7" fill="#CFFAFE"/></g>
+<g class="dot2"><circle cx="465" cy="95" r="24" fill="#34D399" fill-opacity=".2"/><circle cx="465" cy="95" r="7" fill="#D1FAE5"/></g>
+<g class="dot3"><circle cx="800" cy="95" r="24" fill="#FBBF24" fill-opacity=".2"/><circle cx="800" cy="95" r="7" fill="#FEF3C7"/></g>
+<g class="dot4"><circle cx="1135" cy="95" r="24" fill="#A78BFA" fill-opacity=".2"/><circle cx="1135" cy="95" r="7" fill="#EDE9FE"/></g>
+<g class="dot5"><circle cx="1470" cy="95" r="24" fill="#F472B6" fill-opacity=".2"/><circle cx="1470" cy="95" r="7" fill="#FCE7F3"/></g>
+</svg>
