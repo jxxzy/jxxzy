@@ -14,7 +14,21 @@
   @keyframes blink{50%{opacity:0}}
   @keyframes scan{0%{transform:translateX(-180px);opacity:0}20%,75%{opacity:.7}100%{transform:translateX(1750px);opacity:0}}
   @keyframes rise{0%,10%{opacity:.2;transform:translateY(7px)}25%,100%{opacity:1;transform:translateY(0)}}
- </style>
+ 
+    /* GitHub/Camo-safe animation geometry */
+    .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar{
+      transform-box:fill-box;
+      transform-origin:center;
+    }
+    .bar{transform-origin:left center;}
+    .spin,.spin2{transform-box:view-box;transform-origin:800px 188px;}
+    @media (prefers-reduced-motion:reduce){
+      .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar,.spin,.spin2,.scan,.travel,.line,.line2,.line3,.line4,.flow,.wave,.dash{
+        animation-duration:0.001ms!important;
+        animation-iteration-count:1!important;
+      }
+    }
+  </style>
 </defs>
 <rect width="1600" height="250" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="248" rx="23" stroke="#334155"/>
 <rect x="28" y="25" width="1544" height="198" rx="14" fill="#030712" stroke="#1E293B"/>
