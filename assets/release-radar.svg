@@ -13,7 +13,21 @@
   .metric4{animation:metric 3.5s ease-in-out infinite 2.1s}
   @keyframes scan{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
   @keyframes metric{0%,100%{opacity:.55;transform:translateY(2px)}50%{opacity:1;transform:translateY(-3px)}}
- </style>
+ 
+    /* GitHub/Camo-safe animation geometry */
+    .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar{
+      transform-box:fill-box;
+      transform-origin:center;
+    }
+    .bar{transform-origin:left center;}
+    .spin,.spin2{transform-box:view-box;transform-origin:800px 188px;}
+    @media (prefers-reduced-motion:reduce){
+      .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar,.spin,.spin2,.scan,.travel,.line,.line2,.line3,.line4,.flow,.wave,.dash{
+        animation-duration:0.001ms!important;
+        animation-iteration-count:1!important;
+      }
+    }
+  </style>
 </defs>
 <rect width="1600" height="290" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="288" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
 <g transform="translate(65 18)"><circle cx="165" cy="127" r="105" stroke="#405176" stroke-width="1"/><circle cx="165" cy="127" r="70" stroke="#405176" stroke-width="1"/><circle cx="165" cy="127" r="34" stroke="#405176" stroke-width="1"/><path d="M60 127H270M165 22V232" stroke="#405176" stroke-width="1"/><path class="scan" d="M165 127L165 22A105 105 0 0 1 239 52Z" fill="#22D3EE" fill-opacity=".24"/><circle cx="165" cy="127" r="8" fill="#CFFAFE" filter="url(#glow)"/><circle cx="165" cy="127" r="5" fill="#fff"/></g>
