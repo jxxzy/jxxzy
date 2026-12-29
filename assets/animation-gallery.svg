@@ -11,7 +11,21 @@
   .blink3{animation:blink 2.4s ease-in-out infinite 1.6s}
   @keyframes wave{to{stroke-dashoffset:-224}}
   @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
- </style>
+ 
+    /* GitHub/Camo-safe animation geometry */
+    .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar{
+      transform-box:fill-box;
+      transform-origin:center;
+    }
+    .bar{transform-origin:left center;}
+    .spin,.spin2{transform-box:view-box;transform-origin:800px 188px;}
+    @media (prefers-reduced-motion:reduce){
+      .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar,.spin,.spin2,.scan,.travel,.line,.line2,.line3,.line4,.flow,.wave,.dash{
+        animation-duration:0.001ms!important;
+        animation-iteration-count:1!important;
+      }
+    }
+  </style>
 </defs>
 <rect width="1600" height="180" rx="22" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="178" rx="21" stroke="#8BA3C7" stroke-opacity=".2"/>
 <path class="wave" d="M60 104C180 30 290 178 410 104S640 30 760 104S990 178 1110 104S1340 30 1540 104" stroke="url(#wave)" stroke-width="3"/>
