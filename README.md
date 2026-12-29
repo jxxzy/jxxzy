@@ -21,6 +21,10 @@
   <img src="assets/current-build-pipeline.svg" alt="Animated pipeline: HyperBoostX, NEXORAID, NetPro and JXXZY Studio" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/command-center.svg" alt="Animated command center: HyperBoostX, NEXORAID, NetPro and JXXZY Studio" width="100%" />
+</p>
+
 ## About
 
 I am **Josua Siahaan**, also known as **JXXZY** and **MR.4NONY**—an applied Informatics Engineering student at **Universitas Logistik dan Bisnis Internasional (ULBI)**, software developer, product builder and music creator from Indonesia.
@@ -50,6 +54,10 @@ I build practical software for Windows users, online communities, academic proje
 
 <p align="center">
   <img src="assets/profile-telemetry.svg" alt="Animated profile telemetry" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/project-signal.svg" alt="Animated project signal for HyperBoostX, NEXORAID, NetPro and JXXZY Studio" width="100%" />
 </p>
 
 ## HyperBoostX V3
@@ -84,6 +92,10 @@ The active source of truth is now **[jxxzy/hyperboostx-v3](https://github.com/jx
 | Remaining gate | External hardware / VM validation and final evidence review |
 
 No benchmark, FPS, latency or stability claim is presented as measured unless it is backed by an actual test record.
+
+<p align="center">
+  <img src="assets/release-radar.svg" alt="Animated HyperBoostX release radar showing verified release catalog metrics" width="100%" />
+</p>
 
 ## NEXORAID ecosystem
 
@@ -120,6 +132,53 @@ A collaborative Flutter/Dart topographic-survey application for GPS coordinates,
 - [GIS-GOLANG](https://github.com/jxxzy/GIS-GOLANG) — Go and geospatial backend exploration
 - [algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) — algorithm coursework
 - [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) — programming coursework
+
+## Delivery map
+
+<p align="center">
+  <img src="assets/build-timeline.svg" alt="Animated JXXZY build timeline from learning to creating" width="100%" />
+</p>
+
+### Product map
+
+| Layer | Current work | Source of truth |
+| :--- | :--- | :--- |
+| **Desktop product** | HyperBoostX V3: Windows optimization, diagnostics, repair, profiles, snapshots and recovery | [jxxzy/hyperboostx-v3](https://github.com/jxxzy/hyperboostx-v3) |
+| **Web product** | NEXORAID catalog, service information, search, navigation and community entry points | [jxxzy/nexoraid-id.github.io](https://github.com/jxxzy/nexoraid-id.github.io) |
+| **Operations** | HYPEBOTX Discord tickets, panels, roles, moderation, catalog and workflow automation | Private operations repository |
+| **Academic product** | NetPro Messenger, network-programming workflows and LMS integration direction | [jxxzy/netpro.github.io](https://github.com/jxxzy/netpro.github.io) |
+| **Console portal** | HYPEHOSTX web/reference work for the NEXORAID ecosystem | [jxxzy/hypehostx](https://github.com/jxxzy/hypehostx) |
+| **Research / GIS** | Topographic survey, maps, GeoJSON, OpenStreetMap and backend learning | [SIG-3B/Toposurvey](https://github.com/SIG-3B/Toposurvey) · [GIS-GOLANG](https://github.com/jxxzy/GIS-GOLANG) |
+| **Creative studio** | DJ sets, music production, motion visuals, artist identity and event material | [JXXZY YouTube](https://www.youtube.com/@jxxzymix) |
+
+### What I build
+
+- **Windows systems:** native desktop utilities, performance profiles, safe optimization, diagnostics, repair, cleanup and rollback.
+- **Web platforms:** responsive interfaces, public catalogs, dashboards, landing pages, documentation and service portals.
+- **Backend systems:** REST APIs, webhooks, background workers, ticket flows, role-based access and operational integrations.
+- **Community automation:** Discord moderation, support tickets, panels, notifications, catalogs, audit trails and scheduled tasks.
+- **Messenger workflows:** direct messages, groups, contacts, status, file/media handling, voice/video concepts and LMS linking.
+- **Academic software:** GIS, topographic survey, network programming, mobile workflows and measurable research tooling.
+- **Creative technology:** DJ performance, music production, visual identity, animated SVG assets, event pages and promotional material.
+
+### Maturity labels
+
+| Label | Meaning |
+| :--- | :--- |
+| **Public active source** | Public repository that is currently being maintained or used as the main source |
+| **Release candidate** | Feature work and packaging are substantially complete, but an external validation gate remains |
+| **Stabilization track** | Functionality exists but integration, infrastructure or real-device validation is still being closed |
+| **Prototype / exploration** | A design, experiment or reference implementation; not presented as production-ready |
+| **Private operations** | Internal service, deployment or automation work not exposed as a public source repository |
+
+### Evidence I keep
+
+- Release notes, package names, checksums and asset inventories
+- Feature traceability from menu to action and backend behavior
+- Automated tests, UI smoke tests, E2E checks and CI results
+- Backup, restore and emergency-recovery paths for risky operations
+- Explicit separation between implemented, limited, prototype and externally pending work
+- Measured datasets for performance claims instead of invented benchmark numbers
 
 ## Technology stack
 
