@@ -1,0 +1,26 @@
+<svg width="1600" height="220" viewBox="0 0 1600 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY project signal</title>
+<desc id="desc">Animated project status signal for current software and creative work.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#071426"/><stop offset="1" stop-color="#21112F"/></linearGradient>
+ <linearGradient id="line" x1="95" y1="110" x2="1505" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".33" stop-color="#34D399"/><stop offset=".66" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+ <style>
+  .pulse{animation:pulse 2.8s ease-in-out infinite}
+  .pulse2{animation:pulse 2.8s ease-in-out infinite .9s}
+  .pulse3{animation:pulse 2.8s ease-in-out infinite 1.8s}
+  .flow{stroke-dasharray:8 20;animation:flow 7s linear infinite}
+  @keyframes pulse{0%,100%{opacity:.42;transform:scale(.82)}50%{opacity:1;transform:scale(1.16)}}
+  @keyframes flow{to{stroke-dashoffset:-224}}
+ </style>
+</defs>
+<rect width="1600" height="220" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="218" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
+<text x="800" y="34" text-anchor="middle" fill="#D8B4FE" font-family="monospace" font-size="14" letter-spacing="4">PROJECT SIGNAL / BUILD → VERIFY → SHIP → CREATE</text>
+<path d="M110 115H1490" stroke="#3B4968" stroke-width="6" stroke-linecap="round"/><path class="flow" d="M110 115H1490" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+<g class="pulse"><circle cx="210" cy="115" r="30" fill="#22D3EE" opacity=".16" filter="url(#glow)"/><circle cx="210" cy="115" r="9" fill="#CFFAFE"/></g>
+<g class="pulse2"><circle cx="600" cy="115" r="30" fill="#34D399" opacity=".16" filter="url(#glow)"/><circle cx="600" cy="115" r="9" fill="#D1FAE5"/></g>
+<g class="pulse3"><circle cx="1000" cy="115" r="30" fill="#A78BFA" opacity=".16" filter="url(#glow)"/><circle cx="1000" cy="115" r="9" fill="#EDE9FE"/></g>
+<g class="pulse"><circle cx="1390" cy="115" r="30" fill="#F472B6" opacity=".16" filter="url(#glow)"/><circle cx="1390" cy="115" r="9" fill="#FCE7F3"/></g>
+<g fill="white" font-family="Arial" font-size="17" font-weight="700"><text x="210" y="75" text-anchor="middle">HYPERBOOSTX</text><text x="600" y="75" text-anchor="middle">NEXORAID</text><text x="1000" y="75" text-anchor="middle">NETPRO</text><text x="1390" y="75" text-anchor="middle">JXXZY STUDIO</text></g>
+<g fill="#9FB3D1" font-family="monospace" font-size="12"><text x="210" y="163" text-anchor="middle">release candidate</text><text x="600" y="163" text-anchor="middle">web + private ops</text><text x="1000" y="163" text-anchor="middle">stabilization track</text><text x="1390" y="163" text-anchor="middle">music + design</text></g>
+</svg>
