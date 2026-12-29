@@ -12,7 +12,21 @@
   .flow{stroke-dasharray:8 20;animation:flow 7s linear infinite}
   @keyframes pulse{0%,100%{opacity:.42;transform:scale(.82)}50%{opacity:1;transform:scale(1.16)}}
   @keyframes flow{to{stroke-dashoffset:-224}}
- </style>
+ 
+    /* GitHub/Camo-safe animation geometry */
+    .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar{
+      transform-box:fill-box;
+      transform-origin:center;
+    }
+    .bar{transform-origin:left center;}
+    .spin,.spin2{transform-box:view-box;transform-origin:800px 188px;}
+    @media (prefers-reduced-motion:reduce){
+      .pulse,.pulse2,.node,.node2,.node3,.node4,.dot,.dot2,.dot3,.dot4,.dot5,.box,.box2,.box3,.box4,.card,.card2,.card3,.card4,.bar,.spin,.spin2,.scan,.travel,.line,.line2,.line3,.line4,.flow,.wave,.dash{
+        animation-duration:0.001ms!important;
+        animation-iteration-count:1!important;
+      }
+    }
+  </style>
 </defs>
 <rect width="1600" height="220" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="218" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
 <text x="800" y="34" text-anchor="middle" fill="#D8B4FE" font-family="monospace" font-size="14" letter-spacing="4">PROJECT SIGNAL / BUILD → VERIFY → SHIP → CREATE</text>
