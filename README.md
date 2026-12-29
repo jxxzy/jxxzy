@@ -33,6 +33,39 @@
   <img src="assets/animation-gallery.svg" alt="Animated gallery for code, cloud, community and music" width="100%" />
 </p>
 
+
+## Identity & positioning
+
+| Field | Detail |
+|---|---|
+| Name | Daslan Josua Valentino Siahaan |
+| Public identity | JXXZY · MR.4NONY |
+| Base | Indonesia |
+| Education | D4 Teknik Informatika · Universitas Logistik dan Bisnis Internasional (ULBI) |
+| Roles | Software developer · product builder · NEXORAID founder · DJ / producer |
+| Main themes | Windows engineering · web platforms · automation · GIS · applied research · creative technology |
+| Motto | **Fun, Fly, Enjoy.** |
+| Working style | Build with purpose · test with evidence · document the result · ship responsibly |
+
+![Animated JXXZY experience timeline](assets/experience-timeline.svg)
+
+### Operating timeline
+
+| Stage | What it means in my work | Typical output |
+|---|---|---|
+| Learn | Programming, networking, GIS, mobile, operating systems and research foundations | Coursework, prototypes, experiments and technical notes |
+| Build | Turn a requirement into a usable product surface | Desktop apps, websites, bots, dashboards and mobile workflows |
+| Ship | Package the work so another person can reproduce it | Releases, installers, portable packages, checksums and documentation |
+| Operate | Keep source, deployment and user workflows aligned | Cloud hosting, automation, backups, support flow and recovery paths |
+| Create | Connect engineering with music, visuals and identity | DJ sets, production, animated SVGs, posters, banners and event assets |
+
+### What makes the profile different
+
+- **Product thinking:** every large project is organized around a real user workflow, not only a technology demo.
+- **Evidence thinking:** implementation, test evidence, deployment state and external validation are separated clearly.
+- **Safety thinking:** risky system operations need reversibility, recovery paths, secret hygiene and explicit maturity labels.
+- **Creative thinking:** software, sound, motion graphics and brand identity are treated as one connected creative system.
+
 ## About
 
 I am **Josua Siahaan**, also known as **JXXZY** and **MR.4NONY**—an applied Informatics Engineering student at **Universitas Logistik dan Bisnis Internasional (ULBI)**, software developer, product builder and music creator from Indonesia.
@@ -249,6 +282,23 @@ The creative side of the profile is an active engineering direction too:
 - Ozone 12 mastering workflow
 - SVG motion graphics, animated profile visuals and event assets
 - Artist identity, social content, banners, posters and digital experiences
+
+
+## Capability map
+
+![Animated JXXZY service catalog](assets/service-catalog.svg)
+
+| Capability | Detailed scope | Representative work |
+|---|---|---|
+| Windows desktop engineering | C#, .NET, WPF, Win32, registry, services, task scheduler, process/startup control, diagnostics and recovery | HyperBoostX V3 |
+| Performance and systems tooling | Profiles, gaming mode, reversible tuning, backup snapshots, repair, debloat and release packaging | HyperBoostX V3 |
+| Web product delivery | Responsive UI, accessibility, CSP, catalog pages, documentation, navigation, dashboards and public service hubs | NEXORAID Web · personal sites |
+| Backend and integration | REST APIs, webhooks, workers, role routing, storage, migrations, notifications and external service boundaries | NEXORAID · NetPro · bot experiments |
+| Community automation | Discord/WhatsApp-oriented workflows, tickets, roles, panels, catalog, moderation, warranties and audit trails | HYPEBOTX · bot repositories |
+| Academic and GIS software | Flutter/Dart, GPS, elevation, OpenStreetMap, GeoJSON, mapping foundations and measurable experiments | TopoSurvey · GIS projects |
+| AI and developer tooling | MCP workflows, Semantic Kernel exploration, multimodal concepts, prompt-driven automation and quality tooling | AI repositories · engineering workflow |
+| Cloud and operations | Azure VM, Cloudflare, Railway, Ubuntu, Linux, Nginx, Docker, PM2, SSH, TLS and controlled migration | NEXORAID operations |
+| Creative technology | DJ performance, music production, mastering, animated SVG, visual identity and event material | JXXZY Studio |
 
 ## Delivery map
 
@@ -479,6 +529,147 @@ A prototype is not a finished product. A passing unit test is not proof that eve
 | Release engineering | CI/CD, packaging, checksums, release notes and validation gates |
 | Creative technology | DJ identity, animated visuals, event pages, social content and production workflow |
 
+
+## Complete repository inventory
+
+![Animated JXXZY repository constellation](assets/repo-constellation.svg)
+
+**Inventory snapshot:** 57 repositories accessible from the jxxzy account · 55 public · 2 private.
+
+The catalog below is intentionally complete at the account level. A repository's own README, releases and source code remain the source of truth for its current maturity.
+
+<details>
+<summary><b>Core products, ecosystem and public identity</b> · 13 repositories</summary>
+
+<table>
+<thead><tr><th>Repository</th><th>Visibility</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td>[jxxzy](https://github.com/jxxzy/jxxzy)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[hyperboostx-v3](https://github.com/jxxzy/hyperboostx-v3)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[hyperboostx-v3-prototype](https://github.com/jxxzy/hyperboostx-v3-prototype)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[nexoraid-id.github.io](https://github.com/jxxzy/nexoraid-id.github.io)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[nexoraid-bot](https://github.com/jxxzy/nexoraid-bot)</td><td>🔒 Private</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[nexoraid-private-backup](https://github.com/jxxzy/nexoraid-private-backup)</td><td>🔒 Private</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[netpro.github.io](https://github.com/jxxzy/netpro.github.io)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[hypehostx](https://github.com/jxxzy/hypehostx)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[Jxxzy.github.io](https://github.com/jxxzy/Jxxzy.github.io)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[AintSaint.github.io](https://github.com/jxxzy/AintSaint.github.io)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[69SPEEDGACOR.github.io](https://github.com/jxxzy/69SPEEDGACOR.github.io)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[happy-birthday](https://github.com/jxxzy/happy-birthday)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+<tr><td>[bengkelckmrt](https://github.com/jxxzy/bengkelckmrt)</td><td>🌐 Public</td><td>Main products, ecosystem services, websites and identity</td></tr>
+</tbody>
+</table>
+</details>
+
+<details>
+<summary><b>Bots, messaging and automation</b> · 16 repositories</summary>
+
+<table>
+<thead><tr><th>Repository</th><th>Visibility</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td>[cyberoren](https://github.com/jxxzy/cyberoren)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[niia](https://github.com/jxxzy/niia)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[Bot-Js](https://github.com/jxxzy/Bot-Js)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[Whatsapp-BotChat-master](https://github.com/jxxzy/Whatsapp-BotChat-master)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[cl-iteung-bot-main](https://github.com/jxxzy/cl-iteung-bot-main)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[wajxxzybot-main](https://github.com/jxxzy/wajxxzybot-main)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[whatsapp-web.js-main](https://github.com/jxxzy/whatsapp-web.js-main)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[ws](https://github.com/jxxzy/ws)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[webhook](https://github.com/jxxzy/webhook)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[WA-BOT](https://github.com/jxxzy/WA-BOT)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[WA-BOT-MD](https://github.com/jxxzy/WA-BOT-MD)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[WA-CYBEROREN](https://github.com/jxxzy/WA-CYBEROREN)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[gcfbackend](https://github.com/jxxzy/gcfbackend)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[webhooks](https://github.com/jxxzy/webhooks)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[CHAT](https://github.com/jxxzy/CHAT)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+<tr><td>[AI-TEJO](https://github.com/jxxzy/AI-TEJO)</td><td>🌐 Public</td><td>Chat, bot, webhook, ticketing and automation experiments</td></tr>
+</tbody>
+</table>
+</details>
+
+<details>
+<summary><b>GIS, academic and coursework</b> · 16 repositories</summary>
+
+<table>
+<thead><tr><th>Repository</th><th>Visibility</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td>[jsshn12](https://github.com/jxxzy/jsshn12)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[UASALGO](https://github.com/jxxzy/UASALGO)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[Chapter04](https://github.com/jxxzy/Chapter04)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[chapter1](https://github.com/jxxzy/chapter1)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[open-layer](https://github.com/jxxzy/open-layer)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[proposal-proyek3](https://github.com/jxxzy/proposal-proyek3)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GETPOST](https://github.com/jxxzy/GETPOST)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GIS-CHAPTER-3](https://github.com/jxxzy/GIS-CHAPTER-3)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GIS-CHAPTER-5](https://github.com/jxxzy/GIS-CHAPTER-5)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GIS-CHAPTER-9](https://github.com/jxxzy/GIS-CHAPTER-9)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GIS-GEO-CHAPTER6](https://github.com/jxxzy/GIS-GEO-CHAPTER6)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[gis7](https://github.com/jxxzy/gis7)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[skeleton-geospasial-gis](https://github.com/jxxzy/skeleton-geospasial-gis)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[GIS-GOLANG](https://github.com/jxxzy/GIS-GOLANG)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+<tr><td>[pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io)</td><td>🌐 Public</td><td>Geospatial, mobile, algorithms, programming and research coursework</td></tr>
+</tbody>
+</table>
+</details>
+
+<details>
+<summary><b>AI, infrastructure and technology experiments</b> · 12 repositories</summary>
+
+<table>
+<thead><tr><th>Repository</th><th>Visibility</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td>[linux](https://github.com/jxxzy/linux)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[AI](https://github.com/jxxzy/AI)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[minio](https://github.com/jxxzy/minio)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[aistore](https://github.com/jxxzy/aistore)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[go-ethereum](https://github.com/jxxzy/go-ethereum)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[semantic-kernel](https://github.com/jxxzy/semantic-kernel)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[PowerPlatformConnectors](https://github.com/jxxzy/PowerPlatformConnectors)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[react-native-test-app](https://github.com/jxxzy/react-native-test-app)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[activate-sensorcore](https://github.com/jxxzy/activate-sensorcore)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[nlp](https://github.com/jxxzy/nlp)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[elainav6](https://github.com/jxxzy/elainav6)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+<tr><td>[Alice3](https://github.com/jxxzy/Alice3)</td><td>🌐 Public</td><td>AI, cloud components, systems, storage, networking and platform exploration</td></tr>
+</tbody>
+</table>
+</details>
+
+
+## Architecture, quality and release discipline
+
+![Animated JXXZY release quality gates](assets/quality-gates.svg)
+
+| Gate | Required question | Evidence I expect |
+|---|---|---|
+| Scope | What user problem and boundary are being solved? | Requirements, acceptance criteria and known limitations |
+| Architecture | Where does each responsibility live? | Source-of-truth repository, interfaces, data flow and environment map |
+| Implementation | Is the menu or feature connected to real behavior? | Route/action mapping, backend path, error handling and safe defaults |
+| Verification | Does it work beyond a happy-path screenshot? | Unit tests, integration checks, UI smoke, E2E, device/VM checks and logs |
+| Security | Are secrets, permissions and dangerous operations controlled? | Secret hygiene, RBAC, validation, CSP/TLS, rollback and audit trail |
+| Packaging | Can a user install, update, repair and remove it? | Installer, portable build, checksums, versioned release and recovery instructions |
+| Operations | Does the deployed environment match the source? | Deployment status, backups, monitoring, migration record and support path |
+| Acceptance | What remains outside the controlled test environment? | Explicit external gates, owner sign-off and final evidence review |
+
+### Maturity vocabulary
+
+| Label | Meaning |
+|---|---|
+| **Implemented** | The feature has a real implementation path and supporting evidence |
+| **Limited** | The surface exists, but an integration, device or environment boundary remains |
+| **Prototype / exploration** | Useful for learning or design; not presented as production-ready |
+| **Release candidate** | Product and packaging are substantially complete; external validation remains |
+| **Public active source** | The repository is the current public source of truth |
+| **Private operations** | Internal deployment, backup or automation material intentionally kept private |
+
+### Non-negotiable documentation rules
+
+- A badge is a technology reference, not a claim of expert-level mastery.
+- A prototype is not described as production-ready.
+- A passing unit test is not proof that every integration works live.
+- A performance number is only published when it comes from a real test record.
+- Credentials, tokens, private infrastructure details and customer data never belong in a public profile.
+
 ## GitHub activity
 
 <div align="center">
@@ -492,6 +683,21 @@ A prototype is not a finished product. A passing unit test is not proof that eve
 </div>
 
 <sub>Repository statistics and third-party cards are presentation layers. GitHub repositories, releases and project READMEs remain the source of record.</sub>
+
+
+## Creative mode: JXXZY Studio
+
+![Animated JXXZY DJ spectrum](assets/dj-spectrum.svg)
+
+| Area | Tools / workflow | Output |
+|---|---|---|
+| DJ performance | DDJ-FLX10 · Rekordbox · set preparation | Live sets, transitions, performance preparation |
+| Production | Ableton Live · FL Studio | Arrangement, sound design and track production |
+| Mastering | Ozone 12 | Loudness, tonal balance and final polish |
+| Visual identity | SVG motion graphics · Figma · social layouts | Posters, banners, thumbnails, profile visuals and event assets |
+| Artist presence | JXXZY / MR.4NONY | Software, music, community and visual identity in one public profile |
+
+> The engineering side builds the system. The creative side gives the system a voice.
 
 ## Current focus
 
