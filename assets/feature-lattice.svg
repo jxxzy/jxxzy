@@ -1,0 +1,28 @@
+<svg width="1600" height="250" viewBox="0 0 1600 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">JXXZY feature lattice</title>
+<desc id="desc">Animated lattice of engineering capabilities: diagnose, optimize, automate, recover, document and create.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#071426"/><stop offset="1" stop-color="#20122F"/></linearGradient>
+ <linearGradient id="beam" x1="95" y1="125" x2="1505" y2="125" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+ <style>
+  .link{stroke-dasharray:7 16;animation:move 7s linear infinite}
+  .node{animation:pulse 3s ease-in-out infinite}
+  .node2{animation:pulse 3s ease-in-out infinite .8s}
+  .node3{animation:pulse 3s ease-in-out infinite 1.6s}
+  .node4{animation:pulse 3s ease-in-out infinite 2.4s}
+  @keyframes move{to{stroke-dashoffset:-230}}
+  @keyframes pulse{0%,100%{opacity:.5;transform:scale(.88)}50%{opacity:1;transform:scale(1.1)}}
+ </style>
+</defs>
+<rect width="1600" height="250" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="248" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
+<text x="800" y="35" text-anchor="middle" fill="#CFFAFE" font-family="monospace" font-size="14" letter-spacing="4">FEATURE LATTICE / ENGINEERING SURFACE</text>
+<path class="link" d="M125 130H1475" stroke="url(#beam)" stroke-width="2"/><path class="link" d="M265 130L440 80L615 130L790 80L965 130L1140 80L1315 130L1475 80" stroke="#8BA3C7" stroke-opacity=".3"/>
+<g font-family="Arial" font-size="15" font-weight="700" text-anchor="middle"><text x="125" y="80" fill="#67E8F9">DIAGNOSE</text><text x="335" y="183" fill="#6EE7B7">OPTIMIZE</text><text x="545" y="80" fill="#FDE68A">AUTOMATE</text><text x="755" y="183" fill="#C4B5FD">RECOVER</text><text x="965" y="80" fill="#F9A8D4">DOCUMENT</text><text x="1175" y="183" fill="#67E8F9">VALIDATE</text><text x="1385" y="80" fill="#6EE7B7">CREATE</text></g>
+<g class="node"><circle cx="125" cy="130" r="25" fill="#0E7490"/><circle cx="125" cy="130" r="8" fill="#CFFAFE"/></g>
+<g class="node2"><circle cx="335" cy="130" r="25" fill="#15803D"/><circle cx="335" cy="130" r="8" fill="#D1FAE5"/></g>
+<g class="node3"><circle cx="545" cy="130" r="25" fill="#B45309"/><circle cx="545" cy="130" r="8" fill="#FEF3C7"/></g>
+<g class="node4"><circle cx="755" cy="130" r="25" fill="#6D28D9"/><circle cx="755" cy="130" r="8" fill="#EDE9FE"/></g>
+<g class="node"><circle cx="965" cy="130" r="25" fill="#BE185D"/><circle cx="965" cy="130" r="8" fill="#FCE7F3"/></g>
+<g class="node2"><circle cx="1175" cy="130" r="25" fill="#0E7490"/><circle cx="1175" cy="130" r="8" fill="#CFFAFE"/></g>
+<g class="node3"><circle cx="1385" cy="130" r="25" fill="#15803D"/><circle cx="1385" cy="130" r="8" fill="#D1FAE5"/></g>
+</svg>
