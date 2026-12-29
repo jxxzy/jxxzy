@@ -1,0 +1,27 @@
+<svg width="1600" height="290" viewBox="0 0 1600 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">HyperBoostX release radar</title>
+<desc id="desc">Animated release radar highlighting 35 releases, 128 assets, 73 routes and 33 action identifiers.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#071426"/><stop offset=".5" stop-color="#151C3B"/><stop offset="1" stop-color="#25132F"/></linearGradient>
+ <linearGradient id="ring" x1="120" y1="70" x2="420" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+ <style>
+  .scan{animation:scan 4.5s linear infinite;transform-origin:230px 145px}
+  .metric{animation:metric 3.5s ease-in-out infinite}
+  .metric2{animation:metric 3.5s ease-in-out infinite .7s}
+  .metric3{animation:metric 3.5s ease-in-out infinite 1.4s}
+  .metric4{animation:metric 3.5s ease-in-out infinite 2.1s}
+  @keyframes scan{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+  @keyframes metric{0%,100%{opacity:.55;transform:translateY(2px)}50%{opacity:1;transform:translateY(-3px)}}
+ </style>
+</defs>
+<rect width="1600" height="290" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1598" height="288" rx="23" stroke="#8BA3C7" stroke-opacity=".2"/>
+<g transform="translate(65 18)"><circle cx="165" cy="127" r="105" stroke="#405176" stroke-width="1"/><circle cx="165" cy="127" r="70" stroke="#405176" stroke-width="1"/><circle cx="165" cy="127" r="34" stroke="#405176" stroke-width="1"/><path d="M60 127H270M165 22V232" stroke="#405176" stroke-width="1"/><path class="scan" d="M165 127L165 22A105 105 0 0 1 239 52Z" fill="#22D3EE" fill-opacity=".24"/><circle cx="165" cy="127" r="8" fill="#CFFAFE" filter="url(#glow)"/><circle cx="165" cy="127" r="5" fill="#fff"/></g>
+<text x="420" y="57" fill="#67E8F9" font-family="monospace" font-size="14" letter-spacing="3">HYPERBOOSTX V3 / RELEASE RADAR</text>
+<text x="420" y="101" fill="white" font-family="Arial" font-size="21" font-weight="700">Evidence first. Recovery always.</text>
+<text x="420" y="131" fill="#9FB3D1" font-family="Arial" font-size="15">A compact view of the current release catalog and engineering surface.</text>
+<g class="metric"><text x="420" y="204" fill="#67E8F9" font-family="monospace" font-size="34" font-weight="700">35</text><text x="420" y="232" fill="#9FB3D1" font-family="monospace" font-size="12">PUBLISHED RELEASES</text></g>
+<g class="metric2"><text x="700" y="204" fill="#6EE7B7" font-family="monospace" font-size="34" font-weight="700">128</text><text x="700" y="232" fill="#9FB3D1" font-family="monospace" font-size="12">RELEASE ASSETS</text></g>
+<g class="metric3"><text x="980" y="204" fill="#C4B5FD" font-family="monospace" font-size="34" font-weight="700">73</text><text x="980" y="232" fill="#9FB3D1" font-family="monospace" font-size="12">UI / FEATURE ROUTES</text></g>
+<g class="metric4"><text x="1260" y="204" fill="#F9A8D4" font-family="monospace" font-size="34" font-weight="700">33</text><text x="1260" y="232" fill="#9FB3D1" font-family="monospace" font-size="12">ACTION IDENTIFIERS</text></g>
+</svg>
