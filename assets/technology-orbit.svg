@@ -6,8 +6,8 @@
  <linearGradient id="ring" x1="220" y1="60" x2="1380" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".35" stop-color="#34D399"/><stop offset=".68" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
  <style>
-  .spin{transform-origin:800px 180px;animation:spin 24s linear infinite}
-  .spin2{transform-origin:800px 180px;animation:spin 34s linear infinite reverse}
+  .spin{transform-origin:800px 188px;animation:spin 24s linear infinite}
+  .spin2{transform-origin:800px 188px;animation:spin 34s linear infinite reverse}
   .node{animation:breathe 3s ease-in-out infinite}
   .node2{animation:breathe 3s ease-in-out infinite .8s}
   .node3{animation:breathe 3s ease-in-out infinite 1.6s}
