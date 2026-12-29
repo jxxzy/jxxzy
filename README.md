@@ -25,6 +25,14 @@
   <img src="assets/command-center.svg" alt="Animated command center: HyperBoostX, NEXORAID, NetPro and JXXZY Studio" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/terminal-stream.svg" alt="Animated JXXZY terminal stream" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/animation-gallery.svg" alt="Animated gallery for code, cloud, community and music" width="100%" />
+</p>
+
 ## About
 
 I am **Josua Siahaan**, also known as **JXXZY** and **MR.4NONY**—an applied Informatics Engineering student at **Universitas Logistik dan Bisnis Internasional (ULBI)**, software developer, product builder and music creator from Indonesia.
@@ -133,6 +141,115 @@ A collaborative Flutter/Dart topographic-survey application for GPS coordinates,
 - [algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) — algorithm coursework
 - [pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) — programming coursework
 
+## Detailed workbench
+
+<p align="center">
+  <img src="assets/feature-lattice.svg" alt="Animated feature lattice: diagnose, optimize, automate, recover, document, validate and create" width="100%" />
+</p>
+
+### HyperBoostX V3 — Windows product
+
+HyperBoostX is built as a real Windows control center, not a collection of visual-only menu labels. The active repository is **[jxxzy/hyperboostx-v3](https://github.com/jxxzy/hyperboostx-v3)**.
+
+| Product surface | Detail | Evidence / maturity |
+| :--- | :--- | :--- |
+| **Performance & gaming** | Gaming mode, profiles, reversible tuning, launch flow and restore paths | Native implementation and release artifacts |
+| **Diagnostics** | Driver health, CPU turbo/thermal signals, Windows Update history and GPU workload advisory | Implemented diagnostic surface |
+| **Startup & services** | Startup inventory, service panel, scheduled-task inspection and safe disable/restore flows | Feature traceability and safety guards |
+| **Cleanup & repair** | Debloat center, cleanup, troubleshooting and repair workflows | Reversible operations with recovery intent |
+| **Recovery** | Backup snapshot center, emergency recovery and restore-oriented workflows | Recovery path documented and tested where available |
+| **Packaging** | Installer, portable package, release assets, checksums and versioned tags | 35 releases · 128 assets · 0 drafts |
+| **Validation** | UI routes, ActionId mapping, test gates, VM and hardware validation | Release candidate; external validation still pending |
+
+#### HyperBoostX menu families
+
+```text
+Dashboard
+├── Performance Center
+│   ├── Gaming Mode
+│   ├── Performance Profiles
+│   ├── Process Affinity
+│   └── Restore Performance State
+├── Diagnostics
+│   ├── Advanced Diagnostics
+│   ├── Driver Health
+│   ├── CPU Turbo / Thermal
+│   └── GPU Workload Advisory
+├── Windows Control
+│   ├── Startup Manager
+│   ├── Services Panel
+│   ├── Scheduled Tasks Inspector
+│   └── Registry Actions
+├── Cleanup & Repair
+│   ├── Debloat Center
+│   ├── Cleanup Center
+│   ├── Repair & Troubleshooting
+│   └── Trust Center
+└── Recovery & Delivery
+    ├── Backup Snapshot Center
+    ├── Emergency Recovery
+    ├── Installer
+    ├── Portable Package
+    └── Release Evidence
+```
+
+#### Remaining external validation gates
+
+| Gate | What it validates | Profile status |
+| :--- | :--- | :--- |
+| Authenticode signing | Production trust chain and signed-only execution mode | External certificate / signing step |
+| DXGI / PresentMon capture | Real DirectX frame-time and presentation evidence | Requires elevated real-game capture |
+| Clean Windows VM lifecycle | Install, upgrade, repair, uninstall, UAC, crash and reboot behavior | Disposable VM qualification |
+| Hardware matrix | AMD, Intel Arc and battery laptop behavior alongside the RTX host | Physical-device validation |
+| Soak test | Long-running stability, leaks, recovery and log behavior | 24–72 hour execution gate |
+
+No FPS, latency, thermal or performance improvement is advertised as measured without a corresponding test record.
+
+### NEXORAID Web + HYPEBOTX
+
+NEXORAID is a connected product ecosystem with a public web layer and private operations layer.
+
+| Layer | Responsibilities |
+| :--- | :--- |
+| **Public web** | Catalog, search, digital-service information, responsive pages, navigation, support entry points and public announcements |
+| **HYPEBOTX** | Discord ticketing, role routing, service panels, catalog, FAQ, warranty, promo, moderation and operational automation |
+| **Operations** | Order lifecycle, ownership checks, audit trails, backup routines, deployment state and environment alignment |
+| **Delivery** | GitHub source, Cloudflare/web hosting, Azure VM operations and controlled migration paths |
+
+Private credentials and infrastructure state are intentionally not embedded in this public profile.
+
+### NetPro Messenger
+
+NetPro is the academic network-programming product direction. Its intended surface includes:
+
+- Direct messages, group chats, contacts, profiles and status/story flows
+- Text, image, audio, video and document file workflows
+- Reply, reaction, emoticon, delete, once-view and notification behavior
+- Voice-call and video-call flows with real-time transport concepts
+- Superadmin, admin and user roles
+- LMS entry points and academic-service integration
+- Cloud storage, TURN/WebRTC and AI integration tracks where credentials and infrastructure are available
+
+The repository is public, but deployment, credentials and external integrations are tracked separately. Anything not verified live remains marked as stabilization or pending.
+
+### GIS, mobile and applied research
+
+- **TopoSurvey:** Flutter/Dart topographic survey, GPS coordinates, elevation, offline storage, OpenStreetMap and GeoJSON export.
+- **GIS-GOLANG:** Go-based backend and geospatial learning.
+- **skeleton-geospasial-gis:** web mapping and geospatial UI foundation.
+- **Applied research:** Windows performance experiments, repeatable measurements, PC optimization variables and research documentation.
+
+### JXXZY Studio
+
+The creative side of the profile is an active engineering direction too:
+
+- DJ performance and set preparation with DDJ-FLX10
+- Rekordbox workflow and library preparation
+- Ableton Live and FL Studio production
+- Ozone 12 mastering workflow
+- SVG motion graphics, animated profile visuals and event assets
+- Artist identity, social content, banners, posters and digital experiences
+
 ## Delivery map
 
 <p align="center">
@@ -179,6 +296,10 @@ A collaborative Flutter/Dart topographic-survey application for GPS coordinates,
 - Backup, restore and emergency-recovery paths for risky operations
 - Explicit separation between implemented, limited, prototype and externally pending work
 - Measured datasets for performance claims instead of invented benchmark numbers
+
+<p align="center">
+  <img src="assets/technology-orbit.svg" alt="Animated technology orbit across desktop, web, cloud, GIS, AI and creative work" width="100%" />
+</p>
 
 ## Technology stack
 
@@ -299,6 +420,65 @@ Problem
 
 A prototype is not a finished product. A passing unit test is not proof that every integration works in production. Each project keeps its own release notes and source-of-truth documentation.
 
+## Roadmap radar
+
+<p align="center">
+  <img src="assets/roadmap-radar.svg" alt="Animated JXXZY roadmap radar" width="100%" />
+</p>
+
+| Horizon | Focus | Completion signal |
+| :--- | :--- | :--- |
+| **Now** | HyperBoostX V3 implementation, traceability, packaging and release evidence | Repository and release catalog are public |
+| **Next** | Close external validation gates and strengthen hardware / VM evidence | Signed build, clean VM, hardware matrix and soak report |
+| **Operate** | Keep NEXORAID web, HYPEBOTX and deployment environments synchronized | Source, service and operations reflect the same state |
+| **Stabilize** | NetPro Messenger integration, login, storage, real-time and LMS paths | Live verification for each dependency |
+| **Create** | Music, visual identity, public portfolio and event-ready creative assets | Published work with a clear source or demo |
+
+## Repository directory
+
+### Product and platform repositories
+
+| Repository | Role |
+| :--- | :--- |
+| [jxxzy/hyperboostx-v3](https://github.com/jxxzy/hyperboostx-v3) | Native Windows optimizer and control center |
+| [jxxzy/nexoraid-id.github.io](https://github.com/jxxzy/nexoraid-id.github.io) | Public NEXORAID website and digital-service hub |
+| [jxxzy/nexoraid-bot](https://github.com/jxxzy/nexoraid-bot) | Private HYPEBOTX Discord operations repository |
+| [jxxzy/netpro.github.io](https://github.com/jxxzy/netpro.github.io) | NetPro Messenger and LMS integration work |
+| [jxxzy/hypehostx](https://github.com/jxxzy/hypehostx) | Console utility and reference portal |
+| [NEXORAID-ID](https://github.com/NEXORAID-ID) | Organization projects and ecosystem source |
+
+### Academic, GIS and learning repositories
+
+| Repository | Role |
+| :--- | :--- |
+| [SIG-3B/Toposurvey](https://github.com/SIG-3B/Toposurvey) | Collaborative Flutter topographic survey |
+| [jxxzy/skeleton-geospasial-gis](https://github.com/jxxzy/skeleton-geospasial-gis) | Geospatial web foundation |
+| [jxxzy/GIS-GOLANG](https://github.com/jxxzy/GIS-GOLANG) | Go and GIS exploration |
+| [jxxzy/algoritima1.github.io](https://github.com/jxxzy/algoritima1.github.io) | Algorithm coursework |
+| [jxxzy/pbo-ll.github.io](https://github.com/jxxzy/pbo-ll.github.io) | Object-oriented programming coursework |
+| [jxxzy/proposal-proyek3](https://github.com/jxxzy/proposal-proyek3) | Academic project proposal |
+
+### Creative, identity and community repositories
+
+| Repository | Role |
+| :--- | :--- |
+| [jxxzy/AintSaint.github.io](https://github.com/jxxzy/AintSaint.github.io) | Artist, event and booking website |
+| [jxxzy/Jxxzy.github.io](https://github.com/jxxzy/Jxxzy.github.io) | Personal website and identity work |
+| [jxxzy/AI-TEJO](https://github.com/jxxzy/AI-TEJO) | AI / bot and automation experiment |
+| [jxxzy/happy-birthday](https://github.com/jxxzy/happy-birthday) | Creative web project |
+| [jxxzy/jxxzy](https://github.com/jxxzy/jxxzy) | This profile portfolio and visual system |
+
+## Collaboration surface
+
+| If you need | I can work on |
+| :--- | :--- |
+| Windows desktop tool | C#, .NET, WPF, Win32, diagnostics, installers and recovery |
+| Web portfolio or service hub | Responsive UI, catalog, documentation, animations and deployment |
+| Discord automation | Ticketing, roles, panels, catalog, moderation and audit workflows |
+| Academic app | GIS, mobile, network programming, data collection and documentation |
+| Release engineering | CI/CD, packaging, checksums, release notes and validation gates |
+| Creative technology | DJ identity, animated visuals, event pages, social content and production workflow |
+
 ## GitHub activity
 
 <div align="center">
@@ -338,4 +518,4 @@ A prototype is not a finished product. A passing unit test is not proof that eve
 
 </div>
 
-<sub>Last profile refresh: 29 December 2026 · Animated visuals are local SVG assets; they are decorative and do not claim live telemetry.</sub>
+<sub>Last profile refresh: 30 December 2026 · Animated visuals are local SVG assets; they are decorative and do not claim live telemetry.</sub>
